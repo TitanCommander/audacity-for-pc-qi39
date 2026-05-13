@@ -1,4 +1,4 @@
-# 
+# Enhance Audacity for PC | Audacity for Windows with smart Audacity for PC | Audacity for Windows Automation | plugin-support + normalization, the #1 automation. Includes
 
 
 
